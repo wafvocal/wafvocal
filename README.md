@@ -1,31 +1,58 @@
-<a href="https://wafvocal.github.io"><img src="https://wafvocal.github.io/og.png" alt="Kumusta, this is Welch Allyn Vocal, data science and business administration student" width="100%"></a>
+<a href="https://wafvocal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/header-dark.svg"><img alt="Kumusta, this is Welch Allyn Vocal, data science and business administration student" src="https://wafvocal.github.io/readme/header-light.svg" width="100%"></picture></a>
 
-Data science and Business Administration student (Year 3) at the Asian Institute of Management and the University of Houston, working on data pipelines, machine learning and analytics. Currently a Data Science Intern at Converge ICT.
+<p>
+<a href="https://wafvocal.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1b64be?style=for-the-badge"></a>
+<a href="https://wafvocal.github.io/resume.pdf"><img alt="Résumé PDF" src="https://img.shields.io/badge/Résumé%20PDF-f47230?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/wvocal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:vocalwelchallyn@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-**Portfolio:** [wafvocal.github.io](https://wafvocal.github.io), with a case study for each project below.
+| Now | Studying | Based in |
+|---|---|---|
+| Data Science Intern, Converge ICT | Year 3 of 4, Asian Institute of Management and University of Houston | Makati City, Philippines |
 
 ## Projects
 
-| Project | Result | Built with |
-|---|---|---|
-| [Ranked match playstyles and win prediction](https://wafvocal.github.io/work/deadlock-playstyles.html) ([code](https://github.com/wafvocal/BDCC-Final-Project)) | Fighters win 3.4 points more often than their hero's average; playstyle adds 0.0008 AUC once the early soul lead is known | PySpark on AWS EMR and S3, K-means, HDBSCAN, XGBoost |
-| [Wikipedia traffic routes](https://wafvocal.github.io/work/wikipedia-routes.html) ([code](https://github.com/wafvocal/BDCC-Lab-2)) | Article links grew from 24% to 36% of arrivals between 2018 and 2025, across 2.48B referral records | Spark SQL, Parquet |
-| [Coursera next-course recommender](https://wafvocal.github.io/work/coursera-recommender.html) ([code](https://github.com/wafvocal/coursera-next-course-recommender)) | The best recommender beats popularity 2.2 times (hit rate 0.355 against 0.161) | PySpark, FP-Growth, ALS, item-based CF |
-| [Philippine address intelligence](https://wafvocal.github.io/work/ph-address-intelligence.html) ([code](https://github.com/wafvocal/ph-address-intelligence)) | Province names read as towns cause 90% of the baseline's wrong towns; in development | Python, pytest, GitHub Actions |
-| [Competitive team performance prediction](https://wafvocal.github.io/work/pokemon-team-performance.html) ([code](https://github.com/wafvocal/Data-Colloquium-LT-8)) | Team speed was the strongest signal of a winning team; 66% recall | Web scraping, gradient boosting |
-| [Reddit network and bridge users](https://wafvocal.github.io/work/reddit-bridges.html) ([code](https://github.com/wafvocal/Accesslab_MiniProject_Alcantara-Vocal)) | A 12.3% minority of high-entropy users connects the communities | Polars, K-means, Louvain, item-item CF |
+Each card opens its case study on the portfolio.
+
+<table>
+<tr><td width="50%"><a href="https://wafvocal.github.io/work/deadlock-playstyles.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/card-deadlock-playstyles-dark.svg"><img alt="Ranked match playstyles: Fighters win 3.4 points more often than their hero's average" src="https://wafvocal.github.io/readme/card-deadlock-playstyles-light.svg" width="100%"></picture></a><br><sub><a href="https://github.com/wafvocal/BDCC-Final-Project">Code</a></sub></td><td width="50%"><a href="https://wafvocal.github.io/work/wikipedia-routes.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/card-wikipedia-routes-dark.svg"><img alt="Wikipedia traffic routes: article links grew from 24% to 36% of arrivals" src="https://wafvocal.github.io/readme/card-wikipedia-routes-light.svg" width="100%"></picture></a><br><sub><a href="https://github.com/wafvocal/BDCC-Lab-2">Code</a></sub></td></tr>
+<tr><td width="50%"><a href="https://wafvocal.github.io/work/coursera-recommender.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/card-coursera-recommender-dark.svg"><img alt="Coursera recommender: the best model reaches 2.2 times the popular list's hit rate" src="https://wafvocal.github.io/readme/card-coursera-recommender-light.svg" width="100%"></picture></a><br><sub><a href="https://github.com/wafvocal/coursera-next-course-recommender">Code</a></sub></td><td width="50%"><a href="https://wafvocal.github.io/work/ph-address-intelligence.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/card-ph-address-intelligence-dark.svg"><img alt="Philippine address intelligence: province names read as towns cause 90% of wrong towns" src="https://wafvocal.github.io/readme/card-ph-address-intelligence-light.svg" width="100%"></picture></a><br><sub><a href="https://github.com/wafvocal/ph-address-intelligence">Code</a></sub></td></tr>
+<tr><td width="50%"><a href="https://wafvocal.github.io/work/pokemon-team-performance.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/card-pokemon-team-performance-dark.svg"><img alt="Pokélytics: 62% test accuracy" src="https://wafvocal.github.io/readme/card-pokemon-team-performance-light.svg" width="100%"></picture></a><br><sub><a href="https://github.com/wafvocal/Data-Colloquium-LT-8">Code</a></sub></td><td width="50%"><a href="https://wafvocal.github.io/work/reddit-bridges.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/card-reddit-bridges-dark.svg"><img alt="Reddit network: a 12.3% minority of users connects the communities" src="https://wafvocal.github.io/readme/card-reddit-bridges-light.svg" width="100%"></picture></a><br><sub><a href="https://github.com/wafvocal/Accesslab_MiniProject_Alcantara-Vocal">Code</a></sub></td></tr>
+</table>
 
 ## Experience
 
-- **Data Science Intern, Converge ICT Solutions** (Sep 2026 to present): address standardization for a Salesforce CRM migration in Python and PySpark, 95 to 99% fill accuracy across 4M+ records, backed by 388 regression tests.
-- **Data Management and Content Migration Intern, Novo Nordisk** (Jun to Aug 2025): 1M+ rows reconciled across 10 Excel databases; a Power BI coaching dashboard for 20+ users.
+**Data Science Intern, Converge ICT Solutions** · Sep 2026 to present
+Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 95 to 99% fill accuracy across 4M+ records, backed by 388 regression tests, and 100+ workdays of manual work removed.
+
+**Data Management and Content Migration Intern, Novo Nordisk** · Jun to Aug 2025
+1M+ rows reconciled across 10 Excel databases, and a Power BI coaching dashboard for 20+ users, including all 18 regional sales managers.
+
+<details>
+<summary><b>Leadership and volunteering</b></summary>
+
+- **Associate Editor, AIM Visionary** (Jan 2025 to Jan 2026): copyedited 50+ articles for a 20-writer team and redesigned the editorial workflow, 25% faster turnaround.
+- **Spiels and Content Committee Head, AIM Photography Club** (Jan 2025 to Jan 2026): led the 5-member team that set the content structure of rewindbsdsba.com.
+- **Student Volunteer, YMCA Makati NSTP 2** (Mar to Apr 2026): planned a career-camp debate activity and rewrote it as a reusable module.
+
+</details>
+
+## Skills, and where each was used
+
+| Skill | Internships | Projects | Leadership and volunteering |
+|---|:---:|:---:|:---:|
+| Data quality and reconciliation | ● ● | ● | |
+| Data engineering at scale | ● | ● ● ● | |
+| Machine learning and evaluation | | ● ● ● ● | |
+| Analytics and BI | ● ● | ● | |
+| Network analysis | | ● | |
+| Technical, process and editorial writing | | ● ● ● ● ● ● | ● ● ● |
+
+## Build log
+
+<a href="https://wafvocal.github.io/#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/build-log-dark.svg"><img alt="GitHub contributions per day over the last year" src="https://wafvocal.github.io/readme/build-log-light.svg" width="100%"></picture></a>
 
 ## Tools
 
-Python, PySpark, Spark SQL, Polars, AWS EMR and S3, XGBoost, Power BI, Excel, pytest, scikit-learn, pandas, GitHub Actions
-
-## Contact
-
-- Email: [vocalwelchallyn@gmail.com](mailto:vocalwelchallyn@gmail.com)
-- LinkedIn: [linkedin.com/in/wvocal](https://www.linkedin.com/in/wvocal)
-- Portfolio: [wafvocal.github.io](https://wafvocal.github.io)
+<img alt="Python" src="https://img.shields.io/badge/Python-1a1b1d?style=flat-square&logo=python&logoColor=white"> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-1a1b1d?style=flat-square&logo=apachespark&logoColor=white"> <img alt="Spark SQL" src="https://img.shields.io/badge/Spark%20SQL-1a1b1d?style=flat-square&logo=apachespark&logoColor=white"> <img alt="Polars" src="https://img.shields.io/badge/Polars-1a1b1d?style=flat-square&logo=polars&logoColor=white"> <img alt="AWS EMR and S3" src="https://img.shields.io/badge/AWS%20EMR%20and%20S3-1a1b1d?style=flat-square&logo=amazonwebservices&logoColor=white"> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-1a1b1d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-1a1b1d?style=flat-square&logo=powerbi&logoColor=white"> <img alt="Excel" src="https://img.shields.io/badge/Excel-1a1b1d?style=flat-square"> <img alt="pytest" src="https://img.shields.io/badge/pytest-1a1b1d?style=flat-square&logo=pytest&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1a1b1d?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="pandas" src="https://img.shields.io/badge/pandas-1a1b1d?style=flat-square&logo=pandas&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-1a1b1d?style=flat-square&logo=githubactions&logoColor=white">
