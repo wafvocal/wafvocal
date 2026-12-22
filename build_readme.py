@@ -31,10 +31,10 @@ G = "●"
 md = f"""{pic("header", "Kumusta, this is Welch Allyn Vocal, data science and business administration student", "100%", SITE)}
 
 <p>
-{badge("Portfolio", "1b64be", None, SITE)}
-{badge("Résumé PDF", "f47230", None, SITE + "/resume.pdf")}
-{badge("LinkedIn", "161616", "linkedin", "https://www.linkedin.com/in/wvocal")}
-{badge("Email", "161616", "gmail", "mailto:vocalwelchallyn@gmail.com")}
+{pic("btn-portfolio", "Portfolio", None, SITE)}
+{pic("btn-resume", "Résumé PDF", None, SITE + "/resume.pdf")}
+{pic("btn-linkedin", "LinkedIn", None, "https://www.linkedin.com/in/wvocal")}
+{pic("btn-email", "Email", None, "mailto:vocalwelchallyn@gmail.com")}
 </p>
 
 | Now | Studying | Based in |

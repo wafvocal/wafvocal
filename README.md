@@ -1,10 +1,10 @@
 <a href="https://wafvocal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/header-dark.svg"><img alt="Kumusta, this is Welch Allyn Vocal, data science and business administration student" src="https://wafvocal.github.io/readme/header-light.svg" width="100%"></picture></a>
 
 <p>
-<a href="https://wafvocal.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1b64be?style=for-the-badge"></a>
-<a href="https://wafvocal.github.io/resume.pdf"><img alt="Résumé PDF" src="https://img.shields.io/badge/Résumé%20PDF-f47230?style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/wvocal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:vocalwelchallyn@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://wafvocal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-portfolio-dark.svg"><img alt="Portfolio" src="https://wafvocal.github.io/readme/btn-portfolio-light.svg"></picture></a>
+<a href="https://wafvocal.github.io/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-resume-dark.svg"><img alt="Résumé PDF" src="https://wafvocal.github.io/readme/btn-resume-light.svg"></picture></a>
+<a href="https://www.linkedin.com/in/wvocal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-linkedin-dark.svg"><img alt="LinkedIn" src="https://wafvocal.github.io/readme/btn-linkedin-light.svg"></picture></a>
+<a href="mailto:vocalwelchallyn@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-email-dark.svg"><img alt="Email" src="https://wafvocal.github.io/readme/btn-email-light.svg"></picture></a>
 </p>
 
 | Now | Studying | Based in |
