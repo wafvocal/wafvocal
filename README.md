@@ -22,7 +22,7 @@ Data science and Business Administration student (Year 3) at the Asian Institute
 
 ## Tools
 
-Python, PySpark, Spark SQL, Polars, AWS EMR and S3, XGBoost, Power BI, Excel, pytest, GitHub Actions
+Python, PySpark, Spark SQL, Polars, AWS EMR and S3, XGBoost, Power BI, Excel, pytest, scikit-learn, pandas, GitHub Actions
 
 ## Contact
 
