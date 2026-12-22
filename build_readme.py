@@ -68,14 +68,9 @@ Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 
 
 ## Skills, and where each was used
 
-| Skill | Internships | Projects | Leadership and volunteering |
-|---|:---:|:---:|:---:|
-| Data quality and reconciliation | {G} {G} | {G} | |
-| Data engineering at scale | {G} | {G} {G} {G} | |
-| Machine learning and evaluation | | {G} {G} {G} {G} | |
-| Analytics and BI | {G} {G} | {G} | |
-| Network analysis | | {G} | |
-| Technical, process and editorial writing | | {G} {G} {G} {G} {G} {G} | {G} {G} {G} |
+Each block is one internship, project or role that used the skill. The same matrix is on the [portfolio]({SITE}/#skills).
+
+{pic("skills", "Pieces of work behind each skill: data quality 3, data engineering 4, machine learning 4, analytics and BI 3, network analysis 1, writing 9", "100%", SITE + "/#skills")}
 
 ## Build log
 

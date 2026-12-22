@@ -40,14 +40,9 @@ Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 
 
 ## Skills, and where each was used
 
-| Skill | Internships | Projects | Leadership and volunteering |
-|---|:---:|:---:|:---:|
-| Data quality and reconciliation | ● ● | ● | |
-| Data engineering at scale | ● | ● ● ● | |
-| Machine learning and evaluation | | ● ● ● ● | |
-| Analytics and BI | ● ● | ● | |
-| Network analysis | | ● | |
-| Technical, process and editorial writing | | ● ● ● ● ● ● | ● ● ● |
+Each block is one internship, project or role that used the skill. The same matrix is on the [portfolio](https://wafvocal.github.io/#skills).
+
+<a href="https://wafvocal.github.io/#skills"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/skills-dark.svg"><img alt="Pieces of work behind each skill: data quality 3, data engineering 4, machine learning 4, analytics and BI 3, network analysis 1, writing 9" src="https://wafvocal.github.io/readme/skills-light.svg" width="100%"></picture></a>
 
 ## Build log
 
