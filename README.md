@@ -51,9 +51,9 @@ Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 
 
 ## Build log
 
-<a href="https://wafvocal.github.io/#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/build-log-dark.svg"><img alt="GitHub contributions per day over the last year" src="https://wafvocal.github.io/readme/build-log-light.svg" width="100%"></picture></a>
+Every contribution of the last year as a tower, with languages and activity, redrawn each night. The day-by-day log is on the [portfolio](https://wafvocal.github.io/#activity).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wafvocal/wafvocal/output/snake-dark.svg"><img alt="A snake eating the last year of contributions" src="https://raw.githubusercontent.com/wafvocal/wafvocal/output/snake-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-dark.svg"><img alt="The last year of contributions as 3D towers, with language and activity panels" src="profile-3d-contrib/profile-light.svg" width="100%"></picture>
 
 ## Tools
 

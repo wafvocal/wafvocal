@@ -79,9 +79,9 @@ Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 
 
 ## Build log
 
-{pic("build-log", "GitHub contributions per day over the last year", "100%", SITE + "/#activity")}
+Every contribution of the last year as a tower, with languages and activity, redrawn each night. The day-by-day log is on the [portfolio]({SITE}/#activity).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wafvocal/wafvocal/output/snake-dark.svg"><img alt="A snake eating the last year of contributions" src="https://raw.githubusercontent.com/wafvocal/wafvocal/output/snake-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-dark.svg"><img alt="The last year of contributions as 3D towers, with language and activity panels" src="profile-3d-contrib/profile-light.svg" width="100%"></picture>
 
 ## Tools
 
