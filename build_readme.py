@@ -43,7 +43,7 @@ md = f"""{pic("header", "Kumusta, this is Welch Allyn Vocal, data science and bu
 
 ## Projects
 
-Each card opens its case study on the portfolio.
+Each card links to its case study.
 
 <table>
 {chr(10).join(rows)}
@@ -60,7 +60,7 @@ Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 
 <details>
 <summary><b>Leadership and volunteering</b></summary>
 
-- **Associate Editor, AIM Visionary** (Jan 2025 to Jan 2026): copyedited 50+ articles for a 20-writer team and redesigned the editorial workflow, 25% faster turnaround.
+- **Associate Editor, AIM Visionary** (Jan 2025 to Jan 2026): copyedited 50+ articles for a 20-writer team and redesigned the editorial workflow, which cut turnaround by 25%.
 - **Spiels and Content Committee Head, AIM Photography Club** (Jan 2025 to Jan 2026): led the 5-member team that set the content structure of rewindbsdsba.com.
 - **Student Volunteer, YMCA Makati NSTP 2** (Mar to Apr 2026): planned a career-camp debate activity and rewrote it as a reusable module.
 
@@ -74,7 +74,7 @@ Each block is one internship, project or role that used the skill. The same matr
 
 ## Build log
 
-Every contribution of the last year as a tower, with languages and activity, redrawn each night. The day-by-day log is on the [portfolio]({SITE}/#activity).
+Each tower is a day of contributions from the last year, beside the languages and kinds of activity. The day-by-day log is on the [portfolio]({SITE}/#activity).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-dark.svg"><img alt="The last year of contributions as 3D towers, with language and activity panels" src="profile-3d-contrib/profile-light.svg" width="100%"></picture>
 
