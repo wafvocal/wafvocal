@@ -1,6 +1,6 @@
 <a href="https://wafvocal.github.io"><img src="https://wafvocal.github.io/og.png" alt="Kumusta, this is Welch Allyn Vocal, data science and business administration student" width="100%"></a>
 
-Data science and business administration student (Year 3) at the Asian Institute of Management and the University of Houston, working on data pipelines, machine learning and analytics. Currently a Data Science Intern at Converge ICT.
+Data science and Business Administration student (Year 3) at the Asian Institute of Management and the University of Houston, working on data pipelines, machine learning and analytics. Currently a Data Science Intern at Converge ICT.
 
 **Portfolio:** [wafvocal.github.io](https://wafvocal.github.io), with a case study for each project below.
 
