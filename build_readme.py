@@ -81,6 +81,8 @@ Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 
 
 {pic("build-log", "GitHub contributions per day over the last year", "100%", SITE + "/#activity")}
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wafvocal/wafvocal/output/snake-dark.svg"><img alt="A snake eating the last year of contributions" src="https://raw.githubusercontent.com/wafvocal/wafvocal/output/snake-light.svg" width="100%"></picture>
+
 ## Tools
 
 {" ".join([tool("Python", "python"), tool("PySpark", "apachespark"), tool("Spark SQL", "apachespark"), tool("Polars", "polars"), tool("AWS EMR and S3", "amazonwebservices"), tool("XGBoost"), tool("Power BI", "powerbi"), tool("Excel"), tool("pytest", "pytest"), tool("scikit-learn", "scikitlearn"), tool("pandas", "pandas"), tool("GitHub Actions", "githubactions")])}
