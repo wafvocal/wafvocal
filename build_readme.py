@@ -16,12 +16,12 @@ def tool(name, logo=None):
     lg = f"&logo={logo}&logoColor=white" if logo else ""
     return f'<img alt="{name}" src="https://img.shields.io/badge/{name.replace(" ", "%20").replace("-", "--")}-1a1b1d?style=flat-square{lg}">'
 CARDS = [("deadlock-playstyles", "Ranked match playstyles: Fighters win 3.4 points more often than their hero's average"),
-         ("wikipedia-routes", "Wikipedia traffic routes: article links grew from 24% to 36% of arrivals"),
-         ("coursera-recommender", "Coursera recommender: the best model reaches 2.2 times the popular list's hit rate"),
+         ("wikipedia-routes", "How readers arrive at English Wikipedia: article links grew from 24.0% to 35.9% of arrivals"),
+         ("coursera-recommender", "Coursera next-course recommender: three models find the next course for 36.2% to 36.4% of learners, against 16.2% for popular courses"),
          ("ph-address-intelligence", "Philippine address intelligence: province names read as towns cause 90% of wrong towns"),
          ("pokemon-team-performance", "Pokélytics: 62% test accuracy"),
          ("reddit-bridges", "Reddit network: a 12.3% minority of users connects the communities")]
-CODE = {"deadlock-playstyles": "BDCC-Final-Project", "wikipedia-routes": "BDCC-Lab-2", "coursera-recommender": "coursera-next-course-recommender",
+CODE = {"deadlock-playstyles": "BDCC-Final-Project", "wikipedia-routes": "wikipedia-clickstream-referral-routes", "coursera-recommender": "coursera-next-course-recommender",
         "ph-address-intelligence": "ph-address-intelligence", "pokemon-team-performance": "Data-Colloquium-LT-8", "reddit-bridges": "Accesslab_MiniProject_Alcantara-Vocal"}
 rows = []
 for i in range(0, 6, 2):
