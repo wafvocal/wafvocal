@@ -39,10 +39,6 @@ md = f"""{pic("header", "Kumusta, this is Welch Allyn Vocal, data science and bu
 {pic("rule", "")}
 </p>
 
-| Now | Studying | Based in |
-|---|---|---|
-| Data Science Intern, Converge ICT | Year 3 of 4, Asian Institute of Management and University of Houston | Makati City, Philippines |
-
 ## Projects
 
 Each card links to its case study.
@@ -53,11 +49,9 @@ Each card links to its case study.
 
 ## Experience
 
-**Data Science Intern, Converge ICT Solutions** · Sep 2026 to present
-Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 95 to 99% fill accuracy across 4M+ records, backed by 388 regression tests, and 100+ workdays of manual work removed.
+- **Data Science Intern, Converge ICT Solutions** (Sep 2026 to present): automated address cleanup for a Salesforce CRM migration in Python and PySpark: 95 to 99% fill accuracy across 4M+ records, backed by 388 regression tests, and 100+ workdays of manual work removed.
 
-**Data Management and Content Migration Intern, Novo Nordisk** · Jun to Aug 2025
-1M+ rows reconciled across 10 Excel databases, and a Power BI coaching dashboard for 20+ users, including all 18 regional sales managers.
+- **Data Management and Content Migration Intern, Novo Nordisk** (Jun to Aug 2025): 1M+ rows reconciled across 10 Excel databases, and a Power BI coaching dashboard for 20+ users, including all 18 regional sales managers.
 
 <details>
 <summary><b>Leadership and volunteering</b></summary>
@@ -68,24 +62,22 @@ Automated address cleanup for a Salesforce CRM migration in Python and PySpark: 
 
 </details>
 
-## Skills, and where each was used
+## Skills
 
-Each block is one internship, project or role that used the skill. The same matrix is on the [portfolio]({SITE}/#skills).
+Each block is one internship, project or role that applied the skill; the full matrix is on the [portfolio]({SITE}/#skills).
 
 {pic("skills", "Pieces of work behind each skill: data quality 3, data engineering 4, machine learning 4, analytics and BI 3, network analysis 1, writing 9", "100%", SITE + "/#skills")}
 
 ## Build log
 
-Each tower is a day of contributions from the last year, beside the languages and kinds of activity. The day-by-day log is on the [portfolio]({SITE}/#activity).
+Contributions per day over the last 12 months, redrawn every night; select a day on the [portfolio]({SITE}/#activity) to see what was worked on.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-dark.svg"><img alt="The last year of contributions as 3D towers, with language and activity panels" src="profile-3d-contrib/profile-light.svg" width="100%"></picture>
+{pic("build-log", "Contributions per day over the last 12 months, with totals", "100%", SITE + "/#activity")}
 
 ## Tools
 
-{" ".join([tool("Python", "python"), tool("PySpark", "apachespark"), tool("Spark SQL", "apachespark"), tool("Polars", "polars"), tool("AWS EMR and S3", "amazonwebservices"), tool("XGBoost"), tool("Power BI", "powerbi"), tool("Excel"), tool("pytest", "pytest"), tool("scikit-learn", "scikitlearn"), tool("pandas", "pandas"), tool("GitHub Actions", "githubactions")])}<br>
-{" ".join([tool("Claude", "claude"), tool("ChatGPT", "openai")])}
+{" ".join([tool("Python", "python"), tool("PySpark", "apachespark"), tool("Spark SQL", "apachespark"), tool("Polars", "polars"), tool("AWS EMR and S3", "amazonwebservices"), tool("XGBoost"), tool("Power BI", "powerbi"), tool("Excel"), tool("pytest", "pytest"), tool("scikit-learn", "scikitlearn"), tool("pandas", "pandas"), tool("GitHub Actions", "githubactions"), tool("Claude", "claude"), tool("ChatGPT", "openai")])}
 """
-md += f'\n<br>\n\n<p align="center">{pic("stats", "Contributions in the last 12 months, active days, repositories and the last commit, from the Build log", None, SITE + "/#activity")}</p>\n'
 md += '\n<br>\n\n<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=wafvocal&label=Profile%20views&color=1b64be&style=flat-square"></p>\n'
 open("README.md", "w", encoding="utf-8").write(md)
 print("README.md written")
