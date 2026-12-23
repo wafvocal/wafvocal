@@ -85,6 +85,7 @@ Each tower is a day of contributions from the last year, beside the languages an
 {" ".join([tool("Python", "python"), tool("PySpark", "apachespark"), tool("Spark SQL", "apachespark"), tool("Polars", "polars"), tool("AWS EMR and S3", "amazonwebservices"), tool("XGBoost"), tool("Power BI", "powerbi"), tool("Excel"), tool("pytest", "pytest"), tool("scikit-learn", "scikitlearn"), tool("pandas", "pandas"), tool("GitHub Actions", "githubactions")])}<br>
 {" ".join([tool("Claude", "claude"), tool("ChatGPT", "openai")])}
 """
-md += f'\n<br>\n\n<p align="center">{pic("signoff", "Thank you for visiting. Welch Allyn Vocal, Makati City, Philippines", None, SITE)}</p>\n'
+md += f'\n<br>\n\n<p align="center">{pic("stats", "Contributions in the last 12 months, active days, repositories and the last commit, from the Build log", None, SITE + "/#activity")}</p>\n'
+md += '\n<br>\n\n<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=wafvocal&label=Profile%20views&color=1b64be&style=flat-square"></p>\n'
 open("README.md", "w", encoding="utf-8").write(md)
 print("README.md written")

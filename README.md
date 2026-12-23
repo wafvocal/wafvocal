@@ -59,4 +59,8 @@ Each tower is a day of contributions from the last year, beside the languages an
 
 <br>
 
-<p align="center"><a href="https://wafvocal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/signoff-dark.svg"><img alt="Thank you for visiting. Welch Allyn Vocal, Makati City, Philippines" src="https://wafvocal.github.io/readme/signoff-light.svg"></picture></a></p>
+<p align="center"><a href="https://wafvocal.github.io/#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/stats-dark.svg"><img alt="Contributions in the last 12 months, active days, repositories and the last commit, from the Build log" src="https://wafvocal.github.io/readme/stats-light.svg"></picture></a></p>
+
+<br>
+
+<p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=wafvocal&label=Profile%20views&color=1b64be&style=flat-square"></p>
