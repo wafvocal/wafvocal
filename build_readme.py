@@ -30,11 +30,13 @@ for i in range(0, 6, 2):
 G = "●"
 md = f"""{pic("header", "Kumusta, this is Welch Allyn Vocal, data science and business administration student", "100%", SITE)}
 
-<p>
+<p align="center">
+{pic("rule", "")}
 {pic("btn-portfolio", "Portfolio", None, SITE)}
 {pic("btn-resume", "Résumé PDF", None, SITE + "/resume.pdf")}
 {pic("btn-linkedin", "LinkedIn", None, "https://www.linkedin.com/in/wvocal")}
 {pic("btn-email", "Email", None, "mailto:vocalwelchallyn@gmail.com")}
+{pic("rule", "")}
 </p>
 
 | Now | Studying | Based in |
@@ -83,5 +85,6 @@ Each tower is a day of contributions from the last year, beside the languages an
 {" ".join([tool("Python", "python"), tool("PySpark", "apachespark"), tool("Spark SQL", "apachespark"), tool("Polars", "polars"), tool("AWS EMR and S3", "amazonwebservices"), tool("XGBoost"), tool("Power BI", "powerbi"), tool("Excel"), tool("pytest", "pytest"), tool("scikit-learn", "scikitlearn"), tool("pandas", "pandas"), tool("GitHub Actions", "githubactions")])}<br>
 {" ".join([tool("Claude", "claude"), tool("ChatGPT", "openai")])}
 """
+md += f'\n<br>\n\n<p align="center">{pic("signoff", "Thank you for visiting. Welch Allyn Vocal, Makati City, Philippines", None, SITE)}</p>\n'
 open("README.md", "w", encoding="utf-8").write(md)
 print("README.md written")

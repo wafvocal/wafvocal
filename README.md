@@ -1,10 +1,12 @@
 <a href="https://wafvocal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/header-dark.svg"><img alt="Kumusta, this is Welch Allyn Vocal, data science and business administration student" src="https://wafvocal.github.io/readme/header-light.svg" width="100%"></picture></a>
 
-<p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/rule-dark.svg"><img alt="" src="https://wafvocal.github.io/readme/rule-light.svg"></picture>
 <a href="https://wafvocal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-portfolio-dark.svg"><img alt="Portfolio" src="https://wafvocal.github.io/readme/btn-portfolio-light.svg"></picture></a>
 <a href="https://wafvocal.github.io/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-resume-dark.svg"><img alt="Résumé PDF" src="https://wafvocal.github.io/readme/btn-resume-light.svg"></picture></a>
 <a href="https://www.linkedin.com/in/wvocal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-linkedin-dark.svg"><img alt="LinkedIn" src="https://wafvocal.github.io/readme/btn-linkedin-light.svg"></picture></a>
 <a href="mailto:vocalwelchallyn@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/btn-email-dark.svg"><img alt="Email" src="https://wafvocal.github.io/readme/btn-email-light.svg"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/rule-dark.svg"><img alt="" src="https://wafvocal.github.io/readme/rule-light.svg"></picture>
 </p>
 
 | Now | Studying | Based in |
@@ -54,3 +56,7 @@ Each tower is a day of contributions from the last year, beside the languages an
 
 <img alt="Python" src="https://img.shields.io/badge/Python-1a1b1d?style=flat-square&logo=python&logoColor=white"> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-1a1b1d?style=flat-square&logo=apachespark&logoColor=white"> <img alt="Spark SQL" src="https://img.shields.io/badge/Spark%20SQL-1a1b1d?style=flat-square&logo=apachespark&logoColor=white"> <img alt="Polars" src="https://img.shields.io/badge/Polars-1a1b1d?style=flat-square&logo=polars&logoColor=white"> <img alt="AWS EMR and S3" src="https://img.shields.io/badge/AWS%20EMR%20and%20S3-1a1b1d?style=flat-square&logo=amazonwebservices&logoColor=white"> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-1a1b1d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-1a1b1d?style=flat-square&logo=powerbi&logoColor=white"> <img alt="Excel" src="https://img.shields.io/badge/Excel-1a1b1d?style=flat-square"> <img alt="pytest" src="https://img.shields.io/badge/pytest-1a1b1d?style=flat-square&logo=pytest&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1a1b1d?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="pandas" src="https://img.shields.io/badge/pandas-1a1b1d?style=flat-square&logo=pandas&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-1a1b1d?style=flat-square&logo=githubactions&logoColor=white"><br>
 <img alt="Claude" src="https://img.shields.io/badge/Claude-1a1b1d?style=flat-square&logo=claude&logoColor=white"> <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-1a1b1d?style=flat-square&logo=openai&logoColor=white">
+
+<br>
+
+<p align="center"><a href="https://wafvocal.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://wafvocal.github.io/readme/signoff-dark.svg"><img alt="Thank you for visiting. Welch Allyn Vocal, Makati City, Philippines" src="https://wafvocal.github.io/readme/signoff-light.svg"></picture></a></p>
